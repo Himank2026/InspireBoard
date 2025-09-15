@@ -1,0 +1,76 @@
+.profilePage{
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    gap:16px;
+}
+
+.profilePic{
+    width:100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profileName{
+    font-size: 36px;
+    font-weight: 500;
+    margin:0;
+}  
+.profilrUsername{
+    font-weight:300;
+    margin: 0;
+    color:gray;
+}
+.followCount{
+    display: flex;
+    align-items: centre;
+   
+    gap:9px;
+    margin-bottom: 4px;
+}
+.profileButtons{
+  display:flex;
+  gap: 16px;  
+}
+.profileInteractions{
+display: flex;
+align-items: center;
+gap:22px;
+}
+.profileOptions{
+    
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+    font-weight: 500;
+    gap: 22px;
+    cursor: pointer;
+    margin-bottom: 16px;
+    
+    
+}
+.profileOptions span:hover{
+    color:gray;
+}
+.active{
+    border-bottom: 3px solid black;
+}
+.message{
+    border-radius: 25px;
+    border:none;
+    padding:12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.follow{
+    border-radius: 25px;
+    border:none;
+    padding:12px;
+    font-weight: 700;
+    background-color:#0e3c75;
+    color: white;
+    cursor: pointer;
+    
+}
+
+

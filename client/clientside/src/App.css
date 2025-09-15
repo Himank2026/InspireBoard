@@ -1,0 +1,14 @@
+.App {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  
+}
+.rightHome {
+  flex: 1;
+  margin-right: 16px;
+  height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
